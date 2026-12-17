@@ -2,14 +2,14 @@
   <img src="assets/urim-icon.svg" alt="Urim" width="128" height="128">
 </p>
 
-<h1 align="center">Urim for Mac</h1>
+<h1 align="center">Urim app</h1>
 
 <p align="center">
-  Your agents, on your Mac.
+  Your agents, on your computer. Available for Mac.
 </p>
 
 <p align="center">
-  <a href="https://github.com/samjoch/urim.ai/releases/latest/download/Urim.dmg"><b>Download Urim.dmg</b></a>
+  <a href="https://github.com/samjoch/urim.ai/releases/latest/download/Urim.dmg"><b>Download for Mac</b></a>
   ·
   <a href="https://github.com/samjoch/urim.ai/releases">All releases</a>
   ·
@@ -18,16 +18,16 @@
 
 ---
 
-The Urim menu bar app hands each job to Claude Code, on your machine,
-under your own Claude account. You see what runs, and every result
-comes back to you in Urim.
+The Urim app lives in your menu bar and hands each job to Claude Code,
+on your machine, under your own Claude account. You see what runs, and
+every result comes back to you in Urim.
 
-## Install
+## Install on Mac
 
 1. **Install.** Open `Urim.dmg` and drag Urim to Applications. The Urim
    mark appears in your menu bar, with no Dock icon.
 2. **Connect.** In Urim, open **Settings › Local runtimes** and click
-   **Connect a Mac**. Paste the code into the menu bar app.
+   **Connect a Mac**. Paste the code into the Urim app.
 3. **Let it work.** The mark turns solid once the Mac is waiting for
    work. When your Mac sleeps, jobs wait for it.
 
